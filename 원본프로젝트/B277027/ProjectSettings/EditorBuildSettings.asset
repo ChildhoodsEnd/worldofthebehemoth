@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/title.unity
+    guid: 1e3703e3aa5923641882969756cf062e
+  - enabled: 1
+    path: Assets/prolog.unity
+    guid: 42842b6dc8aebc74f9058bd349fe5458
+  - enabled: 1
+    path: Assets/shooting battle part1.unity
+    guid: 1bd5bfbf8f571b041a69ba3b566e3962
+  - enabled: 1
+    path: Assets/shooting battle part2.unity
+    guid: 8db37e6394534f340a88adcb5105df8b
+  - enabled: 1
+    path: Assets/shooting battle part3.unity
+    guid: 0de1c9cb0910fad45900a0183773acb7
+  - enabled: 1
+    path: Assets/DeadScene.unity
+    guid: 7fb53e5887a791e4cb1f7b737c604e3e
